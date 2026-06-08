@@ -1,5 +1,5 @@
 # Tony's Trading Context
-**Version:** 1.0  
+**Version:** 1.1  
 **Last Updated:** 2026-06-08
 
 ---
@@ -7,22 +7,25 @@
 ## GitHub Workflow
 
 For GitHub operations, use bash_tool with git.
-Clone and push using inline authenticated URLs — container is ephemeral so no credential helper is needed or possible.
+Container is ephemeral — no credential helper needed or possible.
 
+**Step 1 — Read credentials from this file first, then use them inline:**
 ```
 Username: tonyhobbyearl-lang
-Repo: Tony-Trading
-Push URL: https://tonyhobbyearl-lang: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@github.com/tonyhobbyearl-lang/Tony-Trading.git
+Repo: Tony-trading
+PAT: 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
 ```
 
-**Standard commands:**
+**Step 2 — Standard commands:**
 ```bash
 # Clone
-git clone https://tonyhobbyearl-lang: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@github.com/tonyhobbyearl-lang/Tony-Trading.git
+git clone https://tonyhobbyearl-lang:[PAT]@github.com/tonyhobbyearl-lang/Tony-trading.git
 
 # Push
-git push https://tonyhobbyearl-lang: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@github.com/tonyhobbyearl-lang/Tony-Trading.git main
+git push https://tonyhobbyearl-lang:[PAT]@github.com/tonyhobbyearl-lang/Tony-trading.git main
 ```
+
+Replace [PAT] with the token above. Never store the PAT in Claude memory — read it from this file each session.
 
 ---
 
